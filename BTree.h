@@ -25,12 +25,12 @@ public:
     void fill(BTreeNode* x, int index);
     void merge(BTreeNode* x, int index);
 
-    void borrowFromPrev(BTreeNode* x, int index);
-    void borrowFromNext(BTreeNode* x, int index);
+    void borrowFromLeft(BTreeNode* x, int index);
+    void borrowFromRight(BTreeNode* x, int index);
 
     std::pair<int, std::string> prethodnik(BTreeNode* x, int index);
     std::pair<int, std::string> sledbenik(BTreeNode* x, int index);
-
+    //komentar
     void print()
     {
         if (root == nullptr) {

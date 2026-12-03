@@ -13,6 +13,7 @@ public:
     std::vector<BTreeNode*> children;
 
     BTreeNode(bool leaf=true) : leaf(leaf), n(0) {}
+   
 };
 
 #endif

@@ -26,8 +26,10 @@ int main()
     x.insert({ 27, "Nemanja" });
     x.insert({ 38, "Filip" });
     x.insert({ 62, "Vuk" });
-
+     
     std::cout << "\nNakon 12 umetanja:\n";
+    x.print();
+    x.remove({ 23, "Marko" });
     x.print();
 
     return 0;
